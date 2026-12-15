@@ -3,7 +3,7 @@
 
 package:
   name: r-ritis
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 327b221872408b1f0fe0cce953685535b66d2fa5d6cac628e1142a26e4856136
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
